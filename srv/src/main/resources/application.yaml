@@ -1,0 +1,58 @@
+
+---
+spring:
+  datasource:
+    password: 2*Q|ES11#6-b]LW`u6]Q9Uu0|^Y`C!?5?%s^MAK=[PTG{0b};_{,m//,:t(p7;&+.e=WEm5(f:hL
+      i|D~KtD)6y@C*@aUBL;wHa5]jb~6~/e-WpH%a5GBTL3~mfR8|YE
+    driver-class-name: com.sap.db.jdbc.Driver
+    url: jdbc:sap://831535c2-d863-4e4c-887f-fb8fbbee3261.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=263E5C839D524432A5F876375709ABFA
+    username: 263E5C839D524432A5F876375709ABFA_1FO102UJIBKL4NIBTPSUC6PGC_RT
+cds:
+  security:
+    mock:
+      users:
+        authenticated:
+          roles:
+          - authenticated-user
+        praveen:
+          password: sasumira
+          roles:
+          - AdminRole
+  data-source:
+    auto-config:
+      enabled: true
+management:
+  endpoint:
+    health:
+      show-components: always
+      probes:
+        enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health
+  health:
+    defaults:
+      enabled: false
+    ping:
+      enabled: true
+    db:
+      enabled: true
+---
+management:
+  endpoint:
+    health:
+      show-components: always
+      probes:
+        enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health
+  health:
+    defaults:
+      enabled: false
+    ping:
+      enabled: true
+    db:
+      enabled: true

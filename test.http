@@ -1,0 +1,30 @@
+GET http://localhost:8080/odata/v4/EmployeeService/Employees
+Authorization: Basic internal:
+
+###POST
+
+POST http://localhost:8080/odata/v4/EmployeeService/Employees
+Content-Type: application/json
+Authorization: Basic internal:
+
+{
+  "name": "Raja",
+  "role": "Labour",
+  "salary": 50000
+}
+
+###Patch
+
+PATCH http://localhost:8080/odata/v4/EmployeeService/Employees(885f9b82-3718-4da2-bdef-e971fa9c1fac)
+Content-Type: application/json
+Authorization: Basic internal:
+
+{
+  "salary": 70000
+}
+cds bind --to SAMPLE_PROJ-db --kind hana
+
+###Delete
+
+DELETE http://localhost:8080/odata/v4/EmployeeService/Employees(486d13c0-a9ea-48a8-a7ad-03f5e299d9ed)
+Authorization: Basic internal:

@@ -1,0 +1,14 @@
+{
+  "requires": {
+    "[development]": {
+      "db": "hana"
+    },
+    "db": "hana",
+    "[production]": {
+      "auth": "xsuaa"
+    }
+  },
+  "hana": {
+    "deploy-format": "hdbtable"
+  }
+}

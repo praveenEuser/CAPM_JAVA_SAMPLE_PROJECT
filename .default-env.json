@@ -1,0 +1,17 @@
+{
+  "VCAP_SERVICES": {
+    "hana": [
+      {
+        "name": "samplecode-hana",
+        "label": "hana",
+        "tags": ["hana"],
+        "credentials": {
+          "url": "jdbc:sap://831535c2-d863-4e4c-887f-fb8fbbee3261.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=263E5C839D524432A5F876375709ABFA",
+          "driver": "com.sap.db.jdbc.Driver",
+          "user": "263E5C839D524432A5F876375709ABFA_1FO102UJIBKL4NIBTPSUC6PGC_RT",
+          "password": "2*Q|ES11#6-b]LW`u6]Q9Uu0|^Y`C!?5?%s^MAK=[PTG{0b};_{,m//,:t(p7;&+.e=WEm5(f:hL i|D~KtD)6y@C*@aUBL;wHa5]jb~6~/e-WpH%a5GBTL3~mfR8|YE"
+        }
+      }
+    ]
+  }
+}
